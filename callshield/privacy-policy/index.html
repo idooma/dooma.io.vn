@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <title>Privacy Policy — CallShield | DOOMA.io.vn</title>
+  <meta name="description" content="Privacy Policy for CallShield - Smart Prefix Call Blocker for Android by Dooma Studio.">
+  <link rel="canonical" href="https://www.dooma.io.vn/callshield/privacy-policy/">
+  <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/css/styles.css">
+  <script defer src="/assets/js/site.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/">
+        <img src="/assets/images/favicon.svg" alt="" width="30" height="30">
+        <span>DOOMA.io.vn</span>
+      </a>
+      <div class="header-controls">
+        <div class="lang-switch" role="group" aria-label="Language selector">
+          <button type="button" class="lang-btn" data-lang-btn="en" aria-pressed="false">EN</button>
+          <button type="button" class="lang-btn" data-lang-btn="vi" aria-pressed="false">VI</button>
+        </div>
+        <button type="button" class="menu-toggle" data-menu-toggle aria-expanded="false" aria-controls="primary-nav">Menu</button>
+      </div>
+      <nav id="primary-nav" class="primary-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="/"><span data-lang="en">Home</span><span data-lang="vi">Trang chủ</span></a></li>
+          <li><a class="nav-link" href="/callshield/">CallShield</a></li>
+          <li><a class="nav-link" href="/mfreevpn/">mFreeVPN</a></li>
+          <li><a class="nav-link" href="/vilomax/">ViloMax</a></li>
+          <li><a class="nav-link" href="/support/"><span data-lang="en">Support</span><span data-lang="vi">Hỗ trợ</span></a></li>
+          <li><a class="nav-link" href="/privacy/" aria-current="page"><span data-lang="en">Privacy</span><span data-lang="vi">Bảo mật</span></a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-banner">
+      <div class="container">
+        <ol class="breadcrumb">
+          <li><a href="/">DOOMA.io.vn</a></li>
+          <li aria-hidden="true">/</li>
+          <li><a href="/callshield/">CallShield</a></li>
+          <li aria-hidden="true">/</li>
+          <li aria-current="page">Privacy Policy</li>
+        </ol>
+        <h1>
+          <span data-lang="en">Privacy Policy — CallShield</span>
+          <span data-lang="vi">Chính Sách Bảo Mật — CallShield</span>
+        </h1>
+        <p>
+          <span data-lang="en">Last Updated: October 27, 2026 · Contact: vn.dooma@gmail.com</span>
+          <span data-lang="vi">Cập nhật lần cuối: 27/10/2026 · Liên hệ: vn.dooma@gmail.com</span>
+        </p>
+      </div>
+    </section>
+
+    <div class="prose-container">
+      <article class="doc-card">
+        <div class="doc-meta-bar">
+          <span><strong>Application:</strong> CallShield - Chặn Cuộc Gọi Rác Theo Đầu Số</span>
+          <span><strong>Last Updated:</strong> 27/10/2026</span>
+          <span><strong>Email:</strong> <a href="mailto:vn.dooma@gmail.com">vn.dooma@gmail.com</a></span>
+        </div>
+
+        <section data-lang="vi">
+          <p>CallShield tôn trọng và cam kết bảo vệ quyền riêng tư của người dùng. Chính sách bảo mật này giải thích cách ứng dụng xử lý dữ liệu khi bạn sử dụng tính năng chặn cuộc gọi theo đầu số, đồng bộ đám mây và hiển thị quảng cáo.</p>
+
+          <h2>1. Quyền truy cập &amp; Dữ liệu cuộc gọi (Call Screening &amp; Phone Permissions)</h2>
+          <ul>
+            <li><strong>Android CallScreeningService:</strong> CallShield sử dụng dịch vụ sàng lọc cuộc gọi chuẩn của hệ điều hành Android (<code>android.telecom.CallScreeningService</code>) để kiểm tra số điện thoại gọi đến có khớp với danh sách đầu số bị chặn (Blacklist) của bạn hay không.</li>
+            <li><strong>Xử lý cục bộ trên thiết bị:</strong> Quá trình kiểm tra và từ chối cuộc gọi diễn ra hoàn toàn cục bộ trên thiết bị của bạn. Chúng tôi KHÔNG tải danh bạ hay nhật ký cuộc gọi của bạn lên bất kỳ máy chủ bên thứ ba nào.</li>
+            <li><strong>Quyền trạng thái điện thoại &amp; danh bạ (nếu cấp):</strong> Chỉ được sử dụng cục bộ trên thiết bị để nhận diện cuộc gọi đến và tránh chặn nhầm số điện thoại nằm trong danh bạ cá nhân của bạn.</li>
+          </ul>
+
+          <h2>2. Tài khoản &amp; Đồng bộ đám mây (Firebase Authentication &amp; Cloud Firestore)</h2>
+          <ul>
+            <li>Khi bạn chủ động đăng nhập bằng tài khoản Google, ứng dụng sử dụng Google Firebase Authentication và Cloud Firestore để lưu trữ: Địa chỉ email, Mã định danh tài khoản (UID), Danh sách đầu số chặn của bạn, Điểm thưởng tích lũy và Số lượng Slot chặn đã mở khóa.</li>
+            <li>Dữ liệu này được mã hóa khi truyền tải (HTTPS/TLS) và chỉ phục vụ mục đích khôi phục cấu hình của bạn khi đổi thiết bị hoặc cài đặt lại ứng dụng.</li>
+            <li>Bạn có thể xóa toàn bộ dữ liệu tài khoản đám mây bất kỳ lúc nào ngay trong mục "Tài khoản" của ứng dụng, xem <a href="/data-deletion/">Hướng dẫn xóa tài khoản &amp; dữ liệu</a>, hoặc gửi yêu cầu tới email hỗ trợ: <a href="mailto:vn.dooma@gmail.com">vn.dooma@gmail.com</a>.</li>
+          </ul>
+
+          <h2>3. Quảng cáo của bên thứ ba (Google AdMob)</h2>
+          <ul>
+            <li>Đối với người dùng gói Miễn Phí, ứng dụng tích hợp Google AdMob để hiển thị quảng cáo biểu ngữ (Banner Ads) và quảng cáo trả thưởng (Rewarded Ads) khi người dùng chủ động xem để tích điểm thưởng.</li>
+            <li>Google AdMob có thể thu thập và sử dụng Mã định danh quảng cáo của thiết bị (Advertising ID), thông tin thiết bị cơ bản và dữ liệu tương tác quảng cáo nhằm hiển thị quảng cáo phù hợp và chống gian lận theo <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Chính sách quyền riêng tư của Google</a>.</li>
+          </ul>
+
+          <h2>4. Chia sẻ dữ liệu &amp; Bảo mật</h2>
+          <ul>
+            <li>Chúng tôi không bán, trao đổi hoặc chia sẻ số điện thoại cá nhân, danh bạ hay nhật ký cuộc gọi của bạn cho bất kỳ bên thứ ba nào.</li>
+            <li>Mọi kết nối tới dịch vụ đám mây của Google (Firebase, AdMob) đều được mã hóa chuẩn công nghiệp (SSL/TLS).</li>
+          </ul>
+
+          <h2>5. Liên hệ (Contact Us)</h2>
+          <p>Nếu bạn có bất kỳ câu hỏi nào về Chính sách bảo mật này hoặc muốn yêu cầu xóa dữ liệu, vui lòng liên hệ:</p>
+          <ul>
+            <li>Email hỗ trợ: <a href="mailto:vn.dooma@gmail.com">vn.dooma@gmail.com</a></li>
+          </ul>
+        </section>
+
+        <section data-lang="en">
+          <p>CallShield ("we", "our", or "us") is committed to protecting your privacy. This Privacy Policy explains how your information is handled when you use the CallShield Android application.</p>
+
+          <h2>1. Call Screening &amp; Phone Permissions</h2>
+          <ul>
+            <li><strong>CallScreeningService:</strong> CallShield uses Android's official <code>CallScreeningService</code> API solely to match incoming phone numbers against your configured prefix blacklist and block unwanted spam calls automatically.</li>
+            <li><strong>On-Device Processing:</strong> Incoming call screening happens locally on your device. We never sell, upload, or share your contacts or call logs with third parties.</li>
+          </ul>
+
+          <h2>2. Google Sign-In &amp; Cloud Sync (Firebase)</h2>
+          <ul>
+            <li>If you choose to sign in with Google, we use Firebase Authentication and Cloud Firestore to sync your prefix rules, reward points, and unlocked blocking slots across devices (storing your email, UID, prefix list, points, and slot count).</li>
+            <li>All synced data is encrypted in transit (HTTPS/TLS). You may permanently delete your account and all synced cloud data at any time directly from the in-app Account tab, follow our <a href="/data-deletion/">Account &amp; Data Deletion guide</a>, or contact us at <a href="mailto:vn.dooma@gmail.com">vn.dooma@gmail.com</a>.</li>
+          </ul>
+
+          <h2>3. Advertising (Google AdMob)</h2>
+          <ul>
+            <li>We use Google AdMob to display banner ads and optional rewarded ads. AdMob may collect and use your device's Advertising ID and diagnostic information for ad serving and fraud prevention in accordance with <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google's Privacy Policy</a>.</li>
+          </ul>
+
+          <h2>4. Data Sharing &amp; Security</h2>
+          <ul>
+            <li>We do not sell, trade, or share your personal phone number, contacts, or call logs with any third party.</li>
+            <li>All connections to Google cloud services (Firebase, AdMob) use industry-standard encryption (SSL/TLS).</li>
+          </ul>
+
+          <h2>5. Contact Information</h2>
+          <p>For privacy inquiries or data deletion requests, please contact us at:</p>
+          <ul>
+            <li>Email: <a href="mailto:vn.dooma@gmail.com">vn.dooma@gmail.com</a></li>
+          </ul>
+        </section>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-bottom">
+      <span>&copy; 2026 Dooma Studio (dooma.io.vn)</span>
+      <span><a href="/">Home</a> · <a href="/callshield/">CallShield</a> · <a href="/data-deletion/">Data Deletion</a> · <a href="/app-ads.txt">app-ads.txt</a></span>
+    </div>
+  </footer>
+</body>
+</html>
